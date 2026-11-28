@@ -1,6 +1,6 @@
 {
-  "versione": "2.0.8",
-  "rilascio": "2026-11-20",
+  "versione": "2.0.9",
+  "rilascio": "2026-11-28",
   "apk": "https://raw.githubusercontent.com/appsuite360/comandebar-aggiornamenti/main/ComandeBar.apk",
-  "note": "Menù di esempio: bottiglietta d'acqua e lattina di cola"
+  "note": "Correzioni: recupero dati più sicuro, conto bloccato durante il pagamento POS, niente doppi ordini dal QR, cassa da altri dispositivi solo con PIN, ripristino di backup grandi"
 }
