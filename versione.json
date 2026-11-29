@@ -1,6 +1,6 @@
 {
-  "versione": "2.1.2",
+  "versione": "2.1.3",
   "rilascio": "2026-11-29",
   "apk": "https://raw.githubusercontent.com/appsuite360/comandebar-aggiornamenti/main/ComandeBar.apk",
-  "note": "Schermate adattate alla risoluzione del tablet (scelta in Impostazioni → Schermo di questo tablet)"
+  "note": "Cassa anche in verticale: tavoli sopra e conto sotto, per tablet da 10, 12 e 15 pollici"
 }
