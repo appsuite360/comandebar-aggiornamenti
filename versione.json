@@ -1,6 +1,6 @@
 {
-  "versione": "2.1.4",
+  "versione": "2.1.5",
   "rilascio": "2026-11-29",
   "apk": "https://raw.githubusercontent.com/appsuite360/comandebar-aggiornamenti/main/ComandeBar.apk",
-  "note": "Menù fissi riconosciuti in automatico: se i piatti ordinati uno per uno formano un menù attivo, il conto applica il prezzo del menù"
+  "note": "Annulla tavolo dalla cassa; le cameriere possono togliere piatti già inviati (da Impostazioni); codice sala sempre obbligatorio e scelto dalla cassa; Avanzate con PIN tecnico per azzerare comande e incassi"
 }
