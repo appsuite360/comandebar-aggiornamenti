@@ -1,6 +1,6 @@
 {
-  "versione": "2.1.1",
+  "versione": "2.1.2",
   "rilascio": "2026-11-29",
   "apk": "https://raw.githubusercontent.com/appsuite360/comandebar-aggiornamenti/main/ComandeBar.apk",
-  "note": "Cassa: tavoli più visibili e tutti in una schermata sui tablet da 10 pollici; icona Assistenza visibile anche su Android 10"
+  "note": "Schermate adattate alla risoluzione del tablet (scelta in Impostazioni → Schermo di questo tablet)"
 }
