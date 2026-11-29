@@ -1,6 +1,6 @@
 {
-  "versione": "2.1.3",
+  "versione": "2.1.4",
   "rilascio": "2026-11-29",
   "apk": "https://raw.githubusercontent.com/appsuite360/comandebar-aggiornamenti/main/ComandeBar.apk",
-  "note": "Cassa anche in verticale: tavoli sopra e conto sotto, per tablet da 10, 12 e 15 pollici"
+  "note": "Menù fissi riconosciuti in automatico: se i piatti ordinati uno per uno formano un menù attivo, il conto applica il prezzo del menù"
 }
